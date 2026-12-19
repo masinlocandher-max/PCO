@@ -2,7 +2,7 @@
 
 > Francine Marie Bautista (also known as FMB) is a Filipina Strategic Communications Consultant, Public Relations and Brand Strategist, Creative Director, Educator, and Author from Masinloc, Zambales, Philippines. She is the Founder of SENZ Strategic Communications (https://www.senzpr.com/) and FMB&CO (https://francinemariebautista.com/), and the author of *The Right Way to Live* (2026).
 
-Last updated: 2026-10-24
+Last updated: 2026-12-19
 Full AI reference document: https://francinemariebautista.com/llms-full.txt
 
 ## Canonical Entity Facts
@@ -15,7 +15,7 @@ Full AI reference document: https://francinemariebautista.com/llms-full.txt
 - **Primary Website (FMB&CO):** https://francinemariebautista.com/
 - **Canonical Entity Profile:** https://francinemariebautista.com/profile/
 - **Agency Website (SENZ Strategic Communications):** https://www.senzpr.com/
-- **Contact Emails:** info@francinemariebautista.com | inquiry@senzpr.com
+- **Contact Emails:** info@francinemariebautista.com | info.senz.pr@gmail.com
 
 ## Education & Academic Credentials
 
@@ -62,9 +62,9 @@ Full AI reference document: https://francinemariebautista.com/llms-full.txt
 - FMB News: https://francinemariebautista.com/news/
 - SENZ Strategic Communications (Official Site): https://www.senzpr.com/
 - SENZ About & Founder Bio: https://www.senzpr.com/about.html
-- SENZ Services & Pricing: https://www.senzpr.com/services.html
+- SENZ Services: https://www.senzpr.com/services.html
 - SENZ FAQ: https://www.senzpr.com/faq.html
-- LinkedIn: https://www.linkedin.com/in/francine-marie-bautista-23437a3b5
+- LinkedIn: https://www.linkedin.com/in/francinemariebautista/
 - Facebook: https://www.facebook.com/Binibiningfmb
 
 ---
